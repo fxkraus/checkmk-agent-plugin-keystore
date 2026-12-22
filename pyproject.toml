@@ -19,8 +19,8 @@ dev = [
     "pytest-md==0.2.0",
     "pytest-emoji==0.2.0",
     "requests-mock==1.12.1",
-    "ruff==0.17.7",
-    "mypy==2.4.1",
+    "ruff==0.17.8",
+    "mypy==2.5.0",
     "gitpython==3.2.1",
 ]
 
